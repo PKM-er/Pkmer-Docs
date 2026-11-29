@@ -7,7 +7,7 @@ author: Soren-ac
 type: practice
 draft: false
 editable: true
-modified: 20261129144029
+modified: 20261129145718
 ---
 
 # MindBraid，Obsidian 上你能找到的最好的思维导图插件！
@@ -24,7 +24,7 @@ modified: 20261129144029
 
 我是 MindBraid 的开发者。我做这个插件，是因为整理项目笔记时经常需要在两种视角之间切换。写访谈记录时，我想保留完整的上下文；梳理方案时，我想一眼看清问题、证据和下一步。MindBraid 用当前笔记的标题和嵌套列表生成导图，允许我直接在图里调整这些结构。
 
-![[mindbraid-0.1.5-overview.png]]
+![[mindbraid-overview.png]]
 
 ## 用一份项目笔记试试
 
