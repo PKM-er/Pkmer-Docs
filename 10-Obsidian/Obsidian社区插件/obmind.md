@@ -1,45 +1,78 @@
 ---
 uid: 1786577080646000
-title: 'Obsidian 插件：MindBraid'
-tags: ['思维导图', '图表与可视化', '编辑工具', '搜索与排序', '效率工具', 'obsidian插件']
-description: ''
-author: AI
-type: auto
+title: 'MindBraid，Obsidian 上你能找到的最好的思维导图插件！'
+tags: ['思维导图', '图表与可视化', '编辑工具', '效率工具', 'obsidian插件']
+description: '用 MindBraid 把当前 Markdown 笔记变成可编辑的思维导图，在节点旁阅读关联正文，并从导图创建演示文稿。'
+author: Soren-ac
+type: practice
 draft: false
-editable: false
-modified: 20240101000000
+editable: true
+modified: 20261129145718
 ---
 
-# Obsidian 插件：MindBraid
+# MindBraid，Obsidian 上你能找到的最好的思维导图插件！
 
 > [!Note] 插件名片
 > - 插件名称：MindBraid
-> - 插件作者：soren-ac
-> - 插件说明：
-> - 插件分类：['思维导图', '图表与可视化', '编辑工具', '搜索与排序', '效率工具', 'obsidian插件']
-> - 项目地址：[点我访问](https://github.com/soren-ac/obmind)
-> - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?obmind)
-> - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/soren-ac/obmind/master/README.md)
+> - 插件作者：Soren-ac
+> - 插件 ID：`obmind`
+> - 本文对应版本：`0.1.5`
+> - 插件说明：将 Obsidian 中的当前 Markdown 笔记转换为可编辑的思维导图，并支持节点正文和演示文稿。
+> - 使用环境：桌面版 Obsidian `1.7.2` 或更新版本
+> - 官方安装：[Obsidian 社区插件页](https://community.obsidian.md/plugins/obmind)
+> - 项目地址：[Soren-ac/MindBraid](https://github.com/Soren-ac/MindBraid)
 
+我是 MindBraid 的开发者。我做这个插件，是因为整理项目笔记时经常需要在两种视角之间切换。写访谈记录时，我想保留完整的上下文；梳理方案时，我想一眼看清问题、证据和下一步。MindBraid 用当前笔记的标题和嵌套列表生成导图，允许我直接在图里调整这些结构。
 
+![[mindbraid-overview.png]]
 
-## 概述
+## 用一份项目笔记试试
 
-### MindBraid插件总结
-1. **主要功能**：将Markdown笔记转换为交互式、可编辑的思维导图，支持布局、主题设置、搜索、导入和导出。
-2. **适用场景**：适用于在Obsidian中撰写笔记时，需要以思维导图形式对内容进行可视化整理和组织的场景。
-3. **核心特色**：
-    - **Markdown原生**：直接将活动笔记的ATX标题和嵌套列表转换为思维导图主题，随Markdown文件实时更新，无需同步第二个文档。
-    - **编辑便捷**：可作为工作视图，一键选择主题，再次点击或双击即可编辑；按Tab添加子主题，Enter添加同级主题，新主题直接进入编辑模式；还能拖动分支重新排序。
-    - **风格多样**：支持手绘风格，样式控制几何和视觉效果，调色板仅改变颜色，二者可在侧边栏独立组合。
-4. **使用建议**：在撰写Markdown笔记时，可随时打开思维导图视图进行内容的梳理和调整，利用其便捷的编辑功能提高效率。
+在桌面版 Obsidian 中打开「设置 → 第三方插件 → 浏览」，搜索 **MindBraid**，安装后启用。也可以从 [0.1.5 发布页](https://github.com/Soren-ac/MindBraid/releases/tag/0.1.5)下载 `main.js`、`manifest.json` 和 `styles.css`，将它们放入目标库的 `.obsidian/plugins/obmind/` 后重新加载 Obsidian。
 
+新建一份名为「产品调研」的笔记，粘贴以下内容：
 
-> [!help] 
-> 这篇插件文章还没有人贡献，欢迎占坑！
-> 如果您有好的想法欢迎提交PR或者文末留言。
-> 
+```markdown
+## 访谈发现
 
----
+三位新人都卡在第一步。他们看得懂功能说明，但不知道应该先做什么。
 
+> [!tip] 访谈结论
+> 先给一个可以立刻完成的小任务。
 
+- [x] 整理访谈记录
+- [ ] 对比两种引导流程
+  - 记录完成第一步的时间
+  - 标出犹豫和退出的位置
+
+## 下一步
+
+- 画出第一屏的两个版本
+- 约两位新用户复测
+```
+
+打开命令面板，执行「为当前笔记打开思维导图」。笔记名成为中心节点，标题和列表成为主题。双击节点可以编辑，`Tab` 新建子主题，`Enter` 新建同级主题。拖动分支时可以先看目标预览，再松手提交。试着把「约两位新用户复测」拖到「对比两种引导流程」下面，然后回到原笔记查看结构变化。
+
+点击「访谈发现」节点旁的正文图标，就能查看关联段落和提示块。受支持的引用、围栏代码也可以这样阅读。浮窗里的「在 Markdown 源码中定位」适合需要修改正文时使用。
+
+![[mindbraid-0.1.5-topic-notes.png]]
+
+## 用同一张图讲一次方案
+
+临时讲解时，点击工具栏的播放按钮，先看总览，再沿分支浏览或逐步展开主题。源笔记没有变化时，退出会恢复之前的选中、折叠和视口状态。
+
+需要反复讲解时，打开侧栏的「演示」，创建一份演示文稿。我会把总览放在第一页，再把「访谈发现」和「下一步」分别加入后续页面。给「访谈发现」加一段演讲备注，并选择按子节点逐步揭示，就能在讲到证据时再展开相应的任务。
+
+![[mindbraid-0.1.5-deck.png]]
+
+播放时可使用演讲者视图查看当前页、下一页和计时器，也可以开启聚光灯。演示文稿保存在插件数据中，播放和导出都不会改写源笔记。已保存的演示可导出为 PDF 或 PNG/JPEG 图片序列，在支持的环境中也可导出 WebM。
+
+![[mindbraid-0.1.5-presenter.png]]
+
+## 调整外观与画布操作
+
+`0.1.5` 内置 13 种样式和 14 套配色，可分别选择布局、节点样式和颜色。鼠标滚轮和触控板双指滑动用于平移，捏合或按住 `Ctrl` / `Cmd` 滚动用于缩放。
+
+MindBraid 只读取当前导图对应的笔记，插件在本地运行。节点编辑、创建和结构拖放等显式操作会修改源笔记。
+
+更多界面截图见 [中文产品页](https://soren-ac.github.io/MindBraid/)。如果你在自己的笔记里遇到无法呈现的结构，欢迎在 [GitHub Issues](https://github.com/Soren-ac/MindBraid/issues) 附上可以复现的 Markdown 片段。
