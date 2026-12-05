@@ -1,7 +1,7 @@
 ---
 uid: 2025033122572087
 title: Obsidian 插件：Mahgen Renderer
-tags: ['图片与PDF', '多媒体', '插件管理', 'obsidian插件']
+tags: ['图片与PDF', '多媒体', '效率工具', 'obsidian插件']
 description: 使用 Mahgen 以行内或块状方式显示麻将图像。
 author: AI
 type: auto
@@ -16,7 +16,7 @@ modified: 20240101000000
 > - 插件名称：Mahgen Renderer
 > - 插件作者：Michael Francis Williams
 > - 插件说明：使用 Mahgen 以行内或块状方式显示麻将图像。
-> - 插件分类：['图片与PDF', '多媒体', '插件管理', 'obsidian插件']
+> - 插件分类：['图片与PDF', '多媒体', '效率工具', 'obsidian插件']
 > - 项目地址：[点我访问](https://github.com/MichaelFW-ui/obsidian-mahgen-plugin)
 > - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?mahgen-renderer)
 > - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/MichaelFW-ui/mahgen-renderer/master/README.md)

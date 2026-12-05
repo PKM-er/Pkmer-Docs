@@ -1,7 +1,7 @@
 ---
 uid: 1780392510942000
 title: 'Obsidian 插件：Ballistics'
-tags: ['数据处理', '图表与可视化', '数据分析', '白板学术与科研', 'obsidian插件']
+tags: ['数据处理', '图表与可视化', '数据分析', '学术与科研', 'obsidian插件']
 description: '可以在Obsidian笔记中嵌入弹道数据。'
 author: AI
 type: auto
@@ -16,7 +16,7 @@ modified: 20240101000000
 > - 插件名称：Ballistics
 > - 插件作者：Jason Heddings
 > - 插件说明：可以在Obsidian笔记中嵌入弹道数据。
-> - 插件分类：['数据处理', '图表与可视化', '数据分析', '白板学术与科研', 'obsidian插件']
+> - 插件分类：['数据处理', '图表与可视化', '数据分析', '学术与科研', 'obsidian插件']
 > - 项目地址：[点我访问](https://github.com/jheddings/obsidian-ballistics)
 > - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?ballistics)
 > - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/jheddings/obsidian-ballistics/master/README.md)

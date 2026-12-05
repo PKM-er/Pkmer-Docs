@@ -1,7 +1,7 @@
 ---
 uid: 2025042920512320
 title: Obsidian 插件：Plugin Update Locker
-tags: ['插件管理', '安全与隐私', '自定义命令', 'obsidian插件']
+tags: ['效率工具', '安全与隐私', '自定义命令', 'obsidian插件']
 description: 阻止特定插件更新
 author: AI
 type: auto
@@ -16,7 +16,7 @@ modified: 20240101000000
 > - 插件名称：Plugin Update Locker
 > - 插件作者：Lemon695
 > - 插件说明：阻止特定插件更新
-> - 插件分类：['插件管理', '安全与隐私', '自定义命令', 'obsidian插件']
+> - 插件分类：['效率工具', '安全与隐私', '自定义命令', 'obsidian插件']
 > - 项目地址：[点我访问](https://github.com/Lemon695/obsidian-plugin-update-locker)
 > - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?plugin-update-locker)
 > - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/Lemon695/obsidian-plugin-update-locker/master/README.md)

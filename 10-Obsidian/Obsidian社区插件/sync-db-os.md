@@ -1,7 +1,7 @@
 ---
 uid: 2024100113285479
 title: Obsidian 插件：sync-db-os
-tags: ['文件管理', '备份与恢复', '协作工具', 'obsidian插件']
+tags: ['文件管理', '备份与恢复', '社交与社区', 'obsidian插件']
 description: For synchronization between multiple platforms
 author: AI
 type: auto
@@ -16,7 +16,7 @@ modified: 20240101000000
 > - 插件名称：sync-db-os
 > - 插件作者：ketd
 > - 插件说明：For synchronization between multiple platforms
-> - 插件分类：['文件管理', '备份与恢复', '协作工具', 'obsidian插件']
+> - 插件分类：['文件管理', '备份与恢复', '社交与社区', 'obsidian插件']
 > - 项目地址：[点我访问](https://github.com/ketd/obsidian-sync-DB-OS)
 > - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?sync-db-os)
 > - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/ketd/obsidian-sync-DB-OS/master/README.md)
