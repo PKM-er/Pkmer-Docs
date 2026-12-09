@@ -7,7 +7,7 @@ author: PKMer
 type: other
 draft: false
 editable: false
-modified: 20260830003437
+modified: 20261205224034
 ---
 
 # Obsidian 社区周报
@@ -20,7 +20,8 @@ modified: 20260830003437
 
 ## 2026
 
-- [[2026-09-30-Obsidian Weekly]]（Lastest! ）
+- [[W49-2026-12-05-Obsidian Weekly]]（Lastest! ）
+- [[2026-09-30-Obsidian Weekly]]
 - [[2026-08-16-Obsidian Weekly]]
 - [[2026-07-05-Obsidian Weekly]]
 - [[2026-06-28-Obsidian Weekly]]
