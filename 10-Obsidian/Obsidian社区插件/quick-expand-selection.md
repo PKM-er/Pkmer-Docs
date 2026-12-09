@@ -7,7 +7,7 @@ author: MuShan
 type: auto
 draft: false
 editable: false
-modified: 20261202103800
+modified: 20261209160200
 ---
 
 # Obsidian 插件：Quick Expand Selection
@@ -25,7 +25,7 @@ modified: 20261202103800
 
 **Quick Expand Selection** 是一款为 Obsidian 打造的编辑器增强插件，将现代 IDE 中高频使用的**扩选文本**与**缩选文本**体验带入 Markdown 笔记编辑中。无需伸手拖拽鼠标，仅通过快捷键即可按照文档语义结构，从最内层的词语或符号平滑逐级扩大选区，或沿历史记录精准回退。
 
-![Quick Expand Selection 演示](../../Resource/Images/quick-expand-selection-demo.gif)
+![Quick Expand Selection 演示](https://cdn.jsdelivr.net/gh/MuShan-bit/PicGoImage@main/img/20261209160133622.gif)
 
 ### 适用场景
 
