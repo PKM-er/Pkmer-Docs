@@ -20,7 +20,8 @@ modified: 20261205224034
 
 ## 2026
 
-- [[W49-2026-12-05-Obsidian Weekly]]（Lastest! ）
+- [[W50-2026-12-12-Obsidian Weekly]]（Lastest! ）
+- [[W49-2026-12-05-Obsidian Weekly]]
 - [[2026-09-30-Obsidian Weekly]]
 - [[2026-08-16-Obsidian Weekly]]
 - [[2026-07-05-Obsidian Weekly]]
