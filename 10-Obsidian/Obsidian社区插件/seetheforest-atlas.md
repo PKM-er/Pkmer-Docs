@@ -1,43 +1,60 @@
 ---
 uid: 1791709369849000
 title: 'Obsidian 插件：See the Forest Atlas'
-tags: ['图表与可视化', '图谱', '导航与状态栏', 'obsidian插件']
-description: 'Explore your local notes as an interactive knowledge constellation. - This plugin has not been manually reviewed by Obsidian staff.'
-author: AI
+tags: ['图表与可视化', '图谱', '知识图谱', '个人知识名片', 'obsidian插件']
+description: '将本地 Obsidian 笔记库渲染为可探索的知识星图：支持导出带个人头像与核心大节点标题的个人知识名片，并内置黑洞吸星与音乐刺刺球两款星图小游戏以零负担偶遇旧笔记。'
+author: Perrin Yong
 type: auto
 draft: false
 editable: false
-modified: 20240101000000
+modified: 20261227221500
 ---
 
 # Obsidian 插件：See the Forest Atlas
 
 > [!Note] 插件名片
 > - 插件名称：See the Forest Atlas
-> - 插件作者：perrin-yong
-> - 插件说明：Explore your local notes as an interactive knowledge constellation. - This plugin has not been manually reviewed by Obsidian staff.
-> - 插件分类：['图表与可视化', '图谱', '导航与状态栏', 'obsidian插件']
-> - 项目地址：[点我访问](https://github.com/seetforest/seetheforest-obsidian-plugin)
+> - 插件作者：Perrin Yong · See the Forest
+> - 插件说明：将本地 Obsidian 笔记库渲染为可探索的知识星图，支持导出带头像与核心大节点标题的个人知识名片，并内置两款星图小游戏偶遇旧笔记。
+> - 插件分类：['知识图谱', '关系图谱', '个人知识名片', '可视化', 'obsidian插件']
+> - 项目地址：[点我访问](https://github.com/SeeTForest/seetheforest-obsidian-plugin)
 > - 国内下载地址：[下载安装](https://pkmer.cn/products/plugin/pluginMarket/?seetheforest-atlas)
-> - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/seetforest/seetheforest-obsidian-plugin/master/README.md)
-
-
+> - 自述文件：[Readme](https://ghproxy.net/https://raw.githubusercontent.com/SeeTForest/seetheforest-obsidian-plugin/main/README.zh-CN.md)
 
 ## 概述
 
-**See the Forest Atlas** 是一款将本地笔记转化为交互式知识星座图的 Obsidian 插件。
+**See the Forest Atlas** 是一款面向桌面版 Obsidian（`1.11.7` 及以上）的知识星图探索、分享与轻互动插件。无需迁移现有文件夹结构、无需补齐特定属性模板或注册任何在线账号，打开当前本地笔记库，笔记即化作星点，真实双链自然聚成疏密不同的星群。
 
-1. **主要功能**：基于 Vault 真实链接构建全局图谱，支持围绕特定笔记探索局部关系，提供深度与方向控制、节点详情查看及独立图面板。
-2. **适用场景**：适用于桌面端 Obsidian（1.11.7+），适合需要深入挖掘笔记间隐性连接、梳理知识脉络的用户，作为原生图谱视图的有力补充。
-3. **核心特色**：完全本地运行，无遥测、无云端上传，保障隐私安全；选中节点不强制切换标签页，避免打断阅读流；支持搜索过滤、颜色分组及键盘无障碍操作。
-4. **使用建议**：目前仅支持桌面端，部分界面标签为中文。若社区市场未收录，需从 GitHub 下载 `main.js` 等文件手动安装。升级前请关闭 Vault 并备份 `data.json`。注意该插件尚未通过官方人工审核，且不支持移动端。
+插件围绕长期记笔记用户的两项高频场景设计：
 
+1. **制作可安全分享的「个人知识名片」**：通过 `分享星图 → 社交名片` 在本地一键导出带个人头像、关注领域与核心大节点主题标题的横版或竖版高清 PNG，默认隐去密集连线与其余数百篇私人叶子笔记的文件名和路径。
+2. **把自己的笔记库当作小游戏来玩，零负担偶遇旧笔记**：写作间隙可在星图左上角随时开启「黑洞吸星」或带三套生成式音色的「刺刺球」，通过「首星」与「本轮笔记」在不输入搜索关键词的前提下重新读到久违的旧文。
 
-> [!help] 
-> 这篇插件文章还没有人贡献，欢迎占坑！
-> 如果您有好的想法欢迎提交PR或者文末留言。
-> 
+## 核心功能特性
 
----
+### 1. 全局与局部星图探索
 
+- **多模式连线切换**：默认进入清爽星群探索视图，悬停或单击星点时高亮邻近关系，右上角可一键切换「无 / 骨架 / 全部」连线。
+- **不打断视线的详情预览**：单击任意笔记节点先弹出详情卡与连接说明，确认需要细读时再点击「阅读原文」打开对应笔记。
+- **局部出入链与筛选配色**：支持围绕当前笔记打开局部星图（可调深度、出链/入链方向与跟随当前笔记），支持路径、标签、属性（如 `[type:moc]`）搜索过滤、排除规则以及按顺序匹配的颜色分组，并提供本机全局大图布局缓存。
 
+### 2. 导出个人知识名片、纯星图壁纸与 8 秒短片
+
+- **社交名片（`分享星图 → 社交名片`）**：
+  - 选择本机 `PNG / JPEG / WebP` 图片缩放拖动框选个人头像，填写昵称、最多 3 个关注领域及可选个人主页或联系方式；
+  - 默认隐藏连线（双链已将相关笔记拉拢为星群，无连线夜空更干净耐看），并默认点亮最多 5 个核心大节点标题；
+  - 打开「检查与修改标题」可逐条编辑显示名称、清空单个标题或一键隐藏全部标题（所有修改仅作用于导出的图片，绝不改动本地笔记）；支持横版（个人主页/头图）与竖版（小红书/朋友圈/手机屏）导出。
+- **普通星图导出（`分享星图`）**：默认剥离全部笔记标题、文件路径与界面面板，可自由切换是否显示连线，并按需附加标题、署名、快照日期与节点关系计数。
+- **8 秒游戏短片（`录制 8 秒`）**：在任一小游戏内点击后继续游玩 8 秒即可预览并保存 `MP4` 或 `WebM` 短片（开启音效时包含游戏原声，不录制桌面其他区域或麦克风）。
+
+### 3. 两款画布级星图小游戏
+
+- **黑洞吸星（Black Hole）**：操控开局小黑洞先吸收边缘零散小笔记积累质量，长大后再回头吞噬库内连接最多的核心枢纽大星。
+- **刺刺球（Urchin）**：内置星海潮汐、绒音钢琴、暖木水滴三种音色；划过星群碰撞消耗能量、停顿即可恢复并提升上限，在至少三个不同有效领域分组中各碰到一颗星即可奏响「三领域和弦」。
+- **免关键词重读与零文件改动**：收集第一颗星后可点「首星」，满两篇后可在退出前打开「本轮笔记」挑选偶遇的旧文返回阅读；点击「恢复星星」或按 `Esc` 即可复原，游戏全程仅作用于当前画布，绝不修改本地 Markdown 文件与双链。
+
+## 安装与使用
+
+1. **官方市场安装**：在桌面版 Obsidian 打开 `设置 → 第三方插件 → 浏览`，搜索 **See the Forest Atlas**，点击安装并启用（也可在 [PKMer 国内插件市场](https://pkmer.cn/products/plugin/pluginMarket/?seetheforest-atlas) 或 [GitHub Releases](https://github.com/SeeTForest/seetheforest-obsidian-plugin/releases) 下载 `main.js`、`manifest.json`、`styles.css` 放入 `.obsidian/plugins/seetheforest-atlas/`）。
+2. **启动星图**：点击左侧工具栏的网络图标「打开 Atlas 全局星图」，或在命令面板运行「打开全局星图」「打开局部星图」。
+3. **隐私说明**：插件 `100%` 在本机离线运行，无账号、无云端上传、无遥测；分享导出前建议在预览窗口核对分组配色及保留的大节点标题。
