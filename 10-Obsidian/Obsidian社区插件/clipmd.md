@@ -7,7 +7,7 @@ author: clip2md
 type: other
 draft: false
 editable: true
-modified: 20261225134800
+modified: 20270102115500
 ---
 
 # Obsidian 插件：Clip2MD
@@ -65,4 +65,4 @@ tags: {{tags}}
 ## 费用与隐私说明
 
 - 插件本身免费开源（MIT），无任何客户端遥测与广告；云端剪藏与音视频转写需连接 Clip2MD 账号（免费账号享有每日免费基础剪藏额度，亦支持小程序激励视频免费补额及按需付费套餐）。
-- 桌面端如需使用知识星球/淘宝本地登录态归档或本地收藏夹辅助读取，可参考官网文档了解桌面整合直装方案。
+- 全渠道统一为单一纯云端同步插件（无自更新器、无外部二进制下载，所有同步文件严格限定在当前 Vault 内）；详细的远程服务域名用途与服务端数据处理说明请参阅项目 [README](https://github.com/clip2md/clip2md-plugin#readme) 与 [隐私政策](https://clip2.md/privacy)。
